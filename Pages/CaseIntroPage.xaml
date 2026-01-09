@@ -1,0 +1,15 @@
+
+    <ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="AnimeDetectiveKids.Pages.CaseIntroPage">
+
+        <VerticalStackLayout Padding="20" Spacing="20">
+        <Image Source="detective.png" HeightRequest="200"/>
+        <Label Text="Oh no! The magic letter A is missing!"
+               FontSize="26"/>
+        <Button Text="SOLVE CASE"
+                FontSize="24"
+                Clicked="Solve_Clicked"/>
+    </VerticalStackLayout>
+</ContentPage>

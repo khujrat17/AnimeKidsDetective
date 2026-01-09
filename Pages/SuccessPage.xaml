@@ -1,0 +1,15 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AnimeDetectiveKids.Pages.SuccessPage"
+             BackgroundColor="#E6FFE6">
+
+    <VerticalStackLayout Padding="20" Spacing="20">
+        <Label Text="🎉 CASE SOLVED!"
+               FontSize="32"
+               HorizontalTextAlignment="Center"/>
+        <Label Text="You found the letter A!"
+               FontSize="24"/>
+        <Button Text="HOME"
+                Clicked="Home_Clicked"/>
+    </VerticalStackLayout>
+</ContentPage>
